@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Triumph Holidays 30-day SEO plan</title>
+<meta name="claude:search" content="A minimal single-page SEO plan of action for a travel agency website rebuild, with two views: the plan and a task tracker. The plan shows Search Console findings, ranking opportunities, issues, who does what and a five-week timeline. The tracker lists every task by week with owner and status, and progress bars. Like a project roadmap with a checklist.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#111214);--sf:light-dark(#f6f7f8,#18191c);--ink:light-dark(#15171a,#ececee);--mu:light-dark(#686d74,#9a9ea6);--ln:light-dark(#e6e7ea,#26282c);--ac:light-dark(#1e4fd8,#6f93ff);--acs:light-dark(#e8eefc,#1b2440)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Geist,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.w{max-width:1040px;margin:0 auto;padding:0 max(24px,4vw)}
+h1,h2,h3{font-weight:500;margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(34px,4.6vw,52px);line-height:1.08;max-width:18ch}
+h2{font-size:clamp(24px,2.6vw,30px);line-height:1.15}
+h3{font-size:17px;font-weight:600;letter-spacing:-.01em}
+p{margin:0}
+.mu{color:var(--mu)}
+.mono{font-family:"Geist Mono",ui-monospace,monospace;font-size:13px}
+header.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+header.top .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{font-weight:500;font-size:15px}.brand span{color:var(--mu)}
+nav.tabs{display:flex;gap:2px;background:var(--sf);padding:3px;border-radius:10px}
+nav.tabs a{font-size:14px;font-weight:500;color:var(--mu);text-decoration:none;padding:7px 16px;border-radius:8px;min-height:36px;display:flex;align-items:center}
+nav.tabs a[aria-current=page]{background:var(--bg);color:var(--ink);box-shadow:0 1px 2px #0000001a}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+section{padding:72px 0;border-top:1px solid var(--ln)}
+.eh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px;margin-bottom:36px}
+.eh p{max-width:60ch}
+@media(max-width:760px){.eh{grid-template-columns:minmax(0,1fr);gap:12px}section{padding:52px 0}}
+.hero{padding:88px 0 64px}
+.hero .lede{font-size:18px;color:var(--mu);max-width:62ch;margin-top:22px}
+.meta{margin-bottom:28px;color:var(--mu)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ln);margin-top:56px}
+.stats div{padding:20px 20px 0 0}
+.stats b{display:block;font-weight:500;font-size:28px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.stats span{font-size:14px;color:var(--mu)}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div{padding-bottom:16px}}
+.tl{margin-top:56px}
+.tl-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.tl-seg{height:6px;border-radius:3px;background:var(--ln);overflow:hidden}
+.tl-seg i{display:block;height:100%;width:0;background:var(--ac);transition:width .9s cubic-bezier(.2,.7,.2,1)}
+.tl-lab{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:10px}
+.tl-lab button{all:unset;cursor:pointer;border-radius:6px;padding:2px 0}
+.tl-lab b{display:block;font-weight:500;font-size:14px}
+.tl-lab span{font-size:13px;color:var(--mu)}
+.tl-note{margin-top:14px;font-size:13px;color:var(--mu)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.chip{font:500 14px Geist,sans-serif;color:var(--mu);background:none;border:1px solid var(--ln);border-radius:99px;padding:0 14px;min-height:36px;cursor:pointer}
+.chip[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
+.op{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.4fr) 72px;gap:20px;align-items:center;padding:16px 0;border-top:1px solid var(--ln)}
+.op .q{font-weight:500}
+.op .n{font-size:14px;color:var(--mu)}
+.bar{height:4px;background:var(--ln);border-radius:2px;overflow:hidden;margin-bottom:6px}
+.bar i{display:block;height:100%;width:0;background:var(--ink);transition:width .8s cubic-bezier(.2,.7,.2,1)}
+.pos{text-align:right}
+.pos b{font-weight:500;font-size:18px;font-variant-numeric:tabular-nums}
+.pos span{display:block;font-size:12px;color:var(--mu)}
+.op p{grid-column:1/-1;color:var(--mu);font-size:15px;margin-top:-6px}
+@media(max-width:640px){.op{grid-template-columns:minmax(0,1fr) 64px}.op .bw{grid-column:1/-1;grid-row:2}}
+details{border-top:1px solid var(--ln)}
+details:last-child{border-bottom:1px solid var(--ln)}
+summary{list-style:none;cursor:pointer;padding:18px 0;display:flex;justify-content:space-between;gap:16px;font-weight:500}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--mu);font-weight:400;font-size:20px;line-height:1;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mu);padding:0 0 18px;max-width:68ch}
+.roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.roles p{color:var(--mu);margin-top:8px;font-size:15px}
+@media(max-width:760px){.roles{grid-template-columns:minmax(0,1fr);gap:24px}}
+.wk{display:grid;grid-template-columns:200px minmax(0,1fr);gap:32px;padding:28px 0;border-top:1px solid var(--ln)}
+.wk .when{color:var(--mu)}
+.wk h3{font-size:19px;margin-bottom:12px}
+.wk ul{margin:0;padding:0;list-style:none}
+.wk li{padding:5px 0 5px 20px;position:relative}
+.wk li::before{content:"";position:absolute;left:2px;top:14px;width:6px;height:6px;border-radius:50%;border:1.5px solid var(--mu)}
+.wk li.ms{font-weight:500}.wk li.ms::before{background:var(--ac);border-color:var(--ac)}
+.wk .del{margin-top:12px;font-size:15px;color:var(--mu)}
+.wk .del b{color:var(--ink);font-weight:500}
+@media(max-width:760px){.wk{grid-template-columns:minmax(0,1fr);gap:8px}}
+table{width:100%;border-collapse:collapse}
+td,th{text-align:left;padding:14px 0;border-top:1px solid var(--ln);vertical-align:top}
+th{font-weight:500;font-size:13px;color:var(--mu);border-top:0;padding-top:0}
+td:last-child,th:last-child{text-align:right;white-space:nowrap;padding-left:16px}
+td small{display:block;font-size:14px;color:var(--mu)}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:0 32px}
+.out div{padding:14px 0;border-top:1px solid var(--ln)}
+.trk-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;margin-bottom:32px}
+.big{font-size:clamp(48px,6vw,72px);font-weight:500;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.sum{display:flex;gap:24px;flex-wrap:wrap;font-size:14px;color:var(--mu);margin-top:28px}
+.sum b{color:var(--ink);font-weight:500}
+.sync{font-size:13px;color:var(--mu);margin-top:10px}
+.filters{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;margin:40px 0 8px}
+.grp{margin-top:36px}
+.grp-h{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-bottom:12px}
+.grp-h .pg{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--mu);white-space:nowrap}
+.grp-h .pg .bar{width:96px;margin:0}
+.grp-h .pg .bar i{background:var(--ac)}
+.task{display:grid;grid-template-columns:minmax(0,1fr) 140px auto;gap:16px;align-items:center;padding:12px 0;border-top:1px solid var(--ln)}
+.task .t{font-size:15px}
+.task.done .t{color:var(--mu)}
+.task .t em{font-style:normal;font-size:12px;font-weight:500;color:var(--ac);margin-right:8px}
+.own{font-size:13px;color:var(--mu)}
+.seg{display:inline-flex;border:1px solid var(--ln);border-radius:8px;overflow:hidden}
+.seg button{font:500 13px Geist,sans-serif;background:none;border:0;color:var(--mu);padding:0 10px;min-height:34px;cursor:pointer;border-left:1px solid var(--ln)}
+.seg button:first-child{border-left:0}
+.seg button[aria-pressed=true]{color:var(--ink);background:var(--sf)}
+.seg button[aria-pressed=true][data-s=done]{color:#fff;background:var(--ac)}
+.seg button[aria-pressed=true][data-s=doing]{color:var(--ac);background:var(--acs)}
+.seg button:disabled{cursor:default}
+@media(max-width:700px){.task{grid-template-columns:minmax(0,1fr) auto}.task .own{grid-column:1;grid-row:2;margin-top:-8px}.task .seg{grid-column:2;grid-row:1/3}.seg button{padding:0 8px}}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--ink);color:var(--bg);font-size:14px;padding:10px 16px;border-radius:8px;transition:.25s;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+footer{border-top:1px solid var(--ln);padding:32px 0 48px;font-size:14px;color:var(--mu)}
+footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:inherit}
+[hidden]{display:none!important}
+.view{animation:fade .35s ease-out}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<header class="top"><div class="w">
+<div class="brand">Triumph Holidays <span>· SEO plan</span></div>
+<nav class="tabs" aria-label="Views"><a href="#plan" id="nav-plan">Plan</a><a href="#tracker" id="nav-tracker">Tracker</a></nav>
+</div></header>
+
+<main id="v-plan" class="view">
+<div class="w"><div class="hero">
+<p class="meta mono">triumphholidays.com · December 2026 · Prepared by Growth Strategist</p>
+<h1>Rebuild the website so it wins the searches Triumph already shows up for.</h1>
+<p class="lede">Google shows Triumph 1,28,393 times in 90 days, but only 1.3% of people click. In weeks 1 and 2 we audit the site and prepare a full SEO blueprint. The developer starts building in week 3 and completes the site in week 5, and we review every stage so the new site launches without losing today's rankings.</p>
+<div class="tl" aria-label="Five-week timeline with progress from the tracker">
+<div class="tl-row" id="tl-bars"></div>
+<div class="tl-lab" id="tl-labs"></div>
+<p class="tl-note" id="tl-note">Progress comes from the tracker.</p>
+</div>
+<div class="stats">
+<div><b>1,28,393</b><span>Times shown in Google</span></div>
+<div><b>1,695</b><span>Clicks to the site</span></div>
+<div><b>1.3%</b><span>Click rate</span></div>
+<div><b>30%</b><span>Clicks from people already searching the brand</span></div>
+</div>
+</div></div>
+
+<section id="today"><div class="w">
+<div class="eh"><h2>Where the site stands</h2><p class="mu">Google Search Console, 15 September – 12 December 2026. The site is visible, but most visits come from people who already know Triumph.</p></div>
+<table>
+<thead><tr><th>Measure</th><th>Today</th></tr></thead>
+<tbody>
+<tr><td>Clicks from Google<small>About 19 a day, mostly brand searches</small></td><td>1,695</td></tr>
+<tr><td>Click rate<small>Titles and snippets don't convince people to click</small></td><td>1.3%</td></tr>
+<tr><td>Average position, mobile vs desktop<small>Lower is better. Desktop rankings are weak</small></td><td>13 / 28</td></tr>
+<tr><td>Share of views in Google AI Overviews<small>Only 0.8% of those views turn into a click</small></td><td>14%</td></tr>
+<tr><td>Pages in the sitemap<small>2 warnings, to be cleaned up in the new site</small></td><td>681</td></tr>
+</tbody></table>
+</div></section>
+
+<section id="wins"><div class="w">
+<div class="eh"><h2>The fastest wins</h2><p class="mu">Searches and pages Google already shows. The bar is how often it was shown in 90 days; position 1–10 is page 1. The new site is built to move these onto page 1.</p></div>
+<div class="chips" role="group" aria-label="Filter by Google page">
+<button class="chip" aria-pressed="true" data-f="all">All</button><button class="chip" aria-pressed="false" data-f="1">Page 1</button><button class="chip" aria-pressed="false" data-f="2">Page 2</button><button class="chip" aria-pressed="false" data-f="3">Page 3 and beyond</button>
+</div>
+<div id="ops"></div>
+</div></section>
+
+<section id="issues"><div class="w">
+<div class="eh"><h2>What the new site must not repeat</h2><p class="mu">All seven are fixed in the rebuild. The two that hurt rankings today, the Malaysia copy and the self-added rating, are also fixed on the live site in week 2.</p></div>
+<div id="iss"></div>
+</div></section>
+
+<section id="roles"><div class="w">
+<div class="eh"><h2>Who does what</h2><p class="mu">We won't patch all 681 pages of the old site. The developer builds the new one; we make sure it's ready to rank from day one.</p></div>
+<div class="roles">
+<div><h3>Growth Strategist</h3><p>SEO blueprint, site structure, page templates, content, redirect map, design and staging reviews, launch checks, Google Business Profile and reviews.</p></div>
+<div><h3>Developer</h3><p>Starts the build in week 3 and completes the site in week 5, on WordPress, following our blueprint and templates, with our review at each stage.</p></div>
+<div><h3>Triumph team</h3><p>Access is already shared. Approval of the developer quote, feedback on designs, package details, trip photos and testimonials.</p></div>
+</div>
+</div></section>
+
+<section id="weeks"><div class="w">
+<div class="eh"><h2>Week by week</h2><p class="mu">Filled dots are milestones. Each week ends with a deliverable you can review. Live status is in the tracker.</p></div>
+<div id="wks"></div>
+</div></section>
+
+<section id="needs"><div class="w">
+<div class="eh"><h2>What we need from you</h2><p class="mu">Everything else is on our side or the developer's.</p></div>
+<table>
+<thead><tr><th>What</th><th>By when</th></tr></thead>
+<tbody>
+<tr><td>Approval of the developer quote, so the build can start in week 3. We will share the quote before end of day on 16 December.</td><td>After 16 Dec</td></tr>
+<tr><td>Decision on the Malaysia subdomain</td><td>Week 2</td></tr>
+<tr><td>Feedback on the designs and page content</td><td>Week 3</td></tr>
+<tr><td>Trip photos, package details and customer testimonials</td><td>Week 3</td></tr>
+</tbody></table>
+</div></section>
+
+<section id="result"><div class="w">
+<div class="eh"><h2>After 30 days</h2><p class="mu">The developer completes the site in week 5. At launch we handle the redirects, the sitemap and close monitoring in Search Console.</p></div>
+<div class="out">
+<div>The new website in build to our blueprint, due in week 5</div>
+<div>A complete SEO blueprint, reviewed designs and the redirect map</div>
+<div>Content written for the key pages of the new site</div>
+<div>Tracking in place, so every enquiry from Google is counted</div>
+<div>Content, Google Business Profile and reviews running every week</div>
+</div>
+</div></section>
+</main>
+
+<main id="v-tracker" class="view" hidden>
+<div class="w" style="padding-top:72px;padding-bottom:72px">
+<div class="trk-head">
+<div><p class="mono mu" style="margin-bottom:14px">Tracker</p><h1 style="max-width:none">Plan progress</h1></div>
+<div class="big" id="pct">0%</div>
+</div>
+<div class="tl" style="margin-top:0"><div class="tl-row" id="tl-bars2"></div><div class="tl-lab" id="tl-labs2"></div></div>
+<div class="sum" id="sum"></div>
+<p class="sync" id="sync">Loading saved status…</p>
+<div class="filters">
+<div class="chips" role="group" aria-label="Filter by status" id="fs">
+<button class="chip" aria-pressed="true" data-v="all">All</button><button class="chip" aria-pressed="false" data-v="todo">To do</button><button class="chip" aria-pressed="false" data-v="doing">In progress</button><button class="chip" aria-pressed="false" data-v="done">Done</button>
+</div>
+<div class="chips" role="group" aria-label="Filter by owner" id="fo">
+<button class="chip" aria-pressed="true" data-v="all">Everyone</button><button class="chip" aria-pressed="false" data-v="gs">Growth Strategist</button><button class="chip" aria-pressed="false" data-v="dev">Developer</button><button class="chip" aria-pressed="false" data-v="tri">Triumph</button>
+</div>
+</div>
+<div id="groups"></div>
+</div>
+</main>
+
+<footer><div class="w"><span>Growth Strategist · <a href="https://growthstrategist.in">growthstrategist.in</a></span><span>+91 63801 45336 · dhasseoanalyst@gmail.com</span></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const ops=[
+{q:'"cruise ship packages"',n:3103,p:7.7,t:'On page 1, but only 1 click. The cruise page title doesn\'t match what people search for.'},
+{q:'Cruise page',n:15839,p:11.1,t:'The second most visible page, with a 0.7% click rate. Its title never mentions Chennai, though "cruise from Chennai" is searched often.'},
+{q:'"vietnam tour package from chennai"',n:1607,p:11.4,t:'Just off page 1. The Vietnam page is shown 7,061 times overall.'},
+{q:'"travel agency in Chennai", 3 versions',n:1546,p:15,t:'The most valuable local searches. Triumph is on page 2 for all of them, positions 12–19.'},
+{q:'Thailand page',n:4668,p:22,t:'Strong demand, ranking on page 3.'},
+{q:'Bhutan page',n:3689,p:42,t:'Strong demand, ranking on page 5.'},
+{q:'"honeymoon packages from chennai"',n:499,p:5,t:'Already working well. The new site protects it.'},
+{q:'Senior citizen tours blog',n:2165,p:13.6,t:'99 clicks. Focused guides for a clear audience bring visitors.'}];
+const mx=Math.max(...ops.map(o=>o.n)),pg=p=>p<=10?1:p<=20?2:3;
+function drawOps(f){
+  $('ops').innerHTML=ops.filter(o=>f==='all'||String(pg(o.p))===f).map(o=>`<div class="op"><div class="q">${esc(o.q)}</div><div class="bw"><div class="bar"><i data-w="${(o.n/mx*100).toFixed(1)}"></i></div><div class="n">${o.n.toLocaleString('en-IN')} views</div></div><div class="pos"><b>${o.p}</b><span>position</span></div><p>${esc(o.t)}</p></div>`).join('');
+  requestAnimationFrame(()=>requestAnimationFrame(()=>$('ops').querySelectorAll('.bar i').forEach(i=>i.style.width=i.dataset.w+'%')));
+}
+document.querySelectorAll('#wins .chip').forEach(c=>c.onclick=()=>{document.querySelectorAll('#wins .chip').forEach(x=>x.setAttribute('aria-pressed',x===c));drawOps(c.dataset.f)});
+drawOps('all');
+
+const iss=[['malaysia.triumphholidays.com is a full copy of the main site','It is open to Google, and every copied page claims to be the original, so rankings are split between two versions.'],['Two honeymoon pages compete for the same searches','/packages/honeymoon-tour/ and /packages/honeymoon-tour-packages/ chase the same searches, so neither gets the full ranking strength.'],['Package titles read like stock codes','For example "Bali 4n 5d – TH1426 – Triumph Holidays". Nobody searches for TH1426.'],['The same meta description on about 560 package pages','Google sees near-duplicates and writes its own snippet instead.'],['Three H1 headings on each package page','A mixed signal about what each page is about.'],['A self-added 5-star rating on every page','Google treats this as spam and can remove all rich results from the site.'],['FAQs copied from other trips','The Italy page shows Switzerland FAQs, which hurts trust with customers and with Google.']];
+$('iss').innerHTML=iss.map(([a,b])=>`<details><summary>${esc(a)}</summary><p>${esc(b)}</p></details>`).join('');
+
+const OWN={gs:'Growth Strategist',dev:'Developer',tri:'Triumph'};
+const weeks=[
+{s:'Audit',d:'Days 1–7',h:'Audit, tracking and baseline',del:'Baseline report and the list of pages to protect',tasks:[
+['w1a','Kick-off done and all access received','tri',1],['w1b','Enquiry tracking in Google Analytics: form, WhatsApp and phone clicks','gs'],['w1c','Full crawl of all 681 pages and the list of pages to protect','gs'],['w1d','Keyword research: cruises, destinations from Chennai, travel agency in Chennai, honeymoon, group and senior citizen tours','gs'],['w1e','AI visibility check across ChatGPT, Gemini, Perplexity and Google AI Overviews','gs'],['w1f','Competitor benchmark: GT Holidays, Veena World, Thomas Cook, SOTC, Pickyourtrail','gs'],['w1g','Developer quote shared (before end of day, 16 Dec), approved and the developer finalised','tri']]},
+{s:'Blueprint',d:'Days 8–14',h:'SEO blueprint for the new website',del:'SEO blueprint and technical spec for the developer',tasks:[
+['w2a','Site structure: destination, "from Chennai", cruise, theme pages and blog categories','gs'],['w2b','Keyword map: one target search per page','gs'],['w2c','URL plan: clean URLs, no stock codes like TH1426','gs'],['w2d','Page templates for home, package, destination, cruise and blog pages','gs'],['w2e','Technical spec: speed, mobile, schema, Rank Math, sitemap and tracking','gs'],['w2f','Live-site fixes: remove the self-added rating, stop Google indexing the Malaysia copy','gs'],['w2g','Decision on the Malaysia subdomain','tri'],['w2h','Blueprint handed over and walked through with the developer','gs',1]]},
+{s:'Build starts',d:'Days 15–21',h:'Developer starts the rebuild',del:'Approved designs, page content and the redirect map',tasks:[
+['w3a','Developer starts building the new website','dev',1],['w3b','SEO review of the homepage and template designs','gs'],['w3c','Feedback on the designs and page content','tri'],['w3d','Content for the homepage, cruise section and top destination pages','gs'],['w3e','Package page content rules: own title, description and FAQs per package','gs'],['w3f','Redirect map: every old URL matched to its new page','gs'],['w3g','Trip photos, package details and testimonials','tri'],['w3h','Content calendar for the next 3 months','gs']]},
+{s:'Build checks',d:'Days 22–30',h:'SEO checks during the build',del:'Staging check report and launch checklist',tasks:[
+['w4a','SEO checks on staging as pages are built','gs'],['w4b','Content loaded and checked on staging','dev'],['w4c','Google Business Profile: categories, services, photos, weekly posts','gs'],['w4d','Review process: WhatsApp review request after every trip','gs'],['w4e','Founder page drafted and LinkedIn profile updated','gs'],['w4f','Launch checklist prepared with the developer','gs'],['w4g','30-day review call','gs']]},
+{s:'Site complete',d:'After day 30',h:'Site completed and ready to launch',del:'Launch report and the month 2 plan',tasks:[
+['w5a','Developer completes the new website','dev',1],['w5b','Full SEO check of the finished site on staging','gs'],['w5c','Every redirect tested','gs'],['w5d','Launch, with the new sitemap submitted to Google','dev'],['w5e','Daily Search Console checks after launch','gs']]}];
+const BASE={w1a:'done'};
+let st=Object.assign({},BASE),fs='all',fo='all',db=null,canWrite=true;
+
+$('wks').innerHTML=weeks.map((w,i)=>`<div class="wk" id="wk${i}"><div><div class="mono mu">Week ${i+1}</div><div class="when">${w.d}</div></div><div><h3>${esc(w.h)}</h3><ul>${w.tasks.map(t=>`<li class="${t[3]?'ms':''}">${esc(t[1])}</li>`).join('')}</ul><p class="del"><b>Deliverable:</b> ${esc(w.del)}</p></div></div>`).join('');
+
+const prog=w=>w.tasks.reduce((a,x)=>a+(st[x[0]]==='done'?1:st[x[0]]==='doing'?.5:0),0)/w.tasks.length;
+function drawTL(bars,labs,jump){
+  $(bars).innerHTML=weeks.map(()=>'<div class="tl-seg"><i></i></div>').join('');
+  $(labs).innerHTML=weeks.map((w,i)=>`<button data-i="${i}"><b>Week ${i+1}</b><span>${esc(w.s)}</span></button>`).join('');
+  $(labs).querySelectorAll('button').forEach(b=>b.onclick=()=>jump(+b.dataset.i));
+}
+drawTL('tl-bars','tl-labs',i=>$('wk'+i).scrollIntoView({behavior:'smooth'}));
+drawTL('tl-bars2','tl-labs2',i=>{const g=$('g'+i);if(g)g.scrollIntoView({behavior:'smooth'})});
+function fillTL(){['tl-bars','tl-bars2'].forEach(id=>$(id).querySelectorAll('i').forEach((el,i)=>el.style.width=(prog(weeks[i])*100)+'%'))}
+
+function render(){
+  const all=weeks.flatMap(w=>w.tasks),n=all.length,c={todo:0,doing:0,done:0};
+  all.forEach(t=>c[st[t[0]]||'todo']++);
+  const pct=Math.round(weeks.reduce((a,w)=>a+prog(w)*w.tasks.length,0)/n*100);
+  $('pct').textContent=pct+'%';
+  $('sum').innerHTML=`<span><b>${c.done}</b> done</span><span><b>${c.doing}</b> in progress</span><span><b>${c.todo}</b> to do</span><span><b>${n}</b> tasks</span>`;
+  $('tl-note').textContent=`Overall progress ${pct}%, from the tracker.`;
+  $('groups').innerHTML=weeks.map((w,i)=>{
+    const rows=w.tasks.filter(t=>(fs==='all'||(st[t[0]]||'todo')===fs)&&(fo==='all'||t[2]===fo));
+    if(!rows.length)return '';
+    const p=Math.round(prog(w)*100);
+    return `<div class="grp" id="g${i}"><div class="grp-h"><h3>Week ${i+1} · ${esc(w.h)}</h3><div class="pg"><div class="bar"><i style="width:${p}%"></i></div>${p}%</div></div>${rows.map(t=>{const s=st[t[0]]||'todo';return `<div class="task ${s}" data-id="${t[0]}"><div class="t">${t[3]?'<em>Milestone</em>':''}${esc(t[1])}</div><div class="own">${OWN[t[2]]}</div><div class="seg" role="group" aria-label="Status">${[['todo','To do'],['doing','In progress'],['done','Done']].map(([k,l])=>`<button data-s="${k}" aria-pressed="${s===k}"${canWrite?'':' disabled'}>${l}</button>`).join('')}</div></div>`}).join('')}</div>`}).join('')||'<p class="mu" style="margin-top:36px">No tasks match these filters.</p>';
+  fillTL();
+}
+function chips(id,set){$(id).querySelectorAll('.chip').forEach(c=>c.onclick=()=>{$(id).querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===c));set(c.dataset.v);render()})}
+chips('fs',v=>fs=v);chips('fo',v=>fo=v);
+
+let tt;function toast(m){const e=$('toast');e.textContent=m;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),2600)}
+$('groups').addEventListener('click',async e=>{
+  const b=e.target.closest('.seg button');if(!b||!canWrite)return;
+  const id=b.closest('.task').dataset.id,s=b.dataset.s,prev=st[id]||'todo';if(s===prev)return;
+  st[id]=s;render();
+  if(!window.claude){try{localStorage.setItem(LS,JSON.stringify(st));toast('Saved in this browser')}catch(_){toast('Changed on this screen only.')}return}
+  if(!db){toast('Changed on this screen only. Sign in to Claude to save it.');return}
+  try{await db.doc('tasks/'+id).set({status:s});toast('Saved')}
+  catch(err){st[id]=prev;canWrite=false;render();toast('Only the plan owner can change status.')}
+});
+
+function route(){
+  const t=location.hash==='#tracker';
+  $('v-plan').hidden=t;$('v-tracker').hidden=!t;
+  $('nav-plan').removeAttribute('aria-current');$('nav-tracker').removeAttribute('aria-current');
+  $(t?'nav-tracker':'nav-plan').setAttribute('aria-current','page');
+  if(location.hash==='#tracker'||location.hash==='#plan')window.scrollTo(0,0);
+}
+addEventListener('hashchange',route);route();render();
+
+const LS='triumph-30day-tracker';
+if(!window.claude){
+  try{const v=JSON.parse(localStorage.getItem(LS)||'{}');for(const k in v)if(['todo','doing','done'].includes(v[k]))st[k]=v[k]}catch(_){}
+  render();$('sync').textContent='Status is saved in this browser.';
+}else{
+const timer=setTimeout(()=>{$('sync').textContent='Showing the starting status. Saved status could not be loaded.'},10000);
+(async()=>{
+  try{
+    db=await window.claude?.use?.('db');
+    if(!db){clearTimeout(timer);$('sync').textContent='Showing the starting status. Sign in to Claude to see live status.';return}
+    db.collection('tasks').onSnapshot(snap=>{
+      clearTimeout(timer);
+      const next=Object.assign({},BASE);
+      snap.docs.forEach(d=>{const v=d.data()?.status;if(['todo','doing','done'].includes(v))next[d.id]=v});
+      st=next;render();
+      $('sync').textContent='Live status. Changes save automatically.';
+    },()=>{clearTimeout(timer);$('sync').textContent='Saved status could not be loaded. Showing the starting status.'});
+  }catch(e){clearTimeout(timer);$('sync').textContent='Showing the starting status.'}
+})();
+}
+}
+</script>
+</body></html>
